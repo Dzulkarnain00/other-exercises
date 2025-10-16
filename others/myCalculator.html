@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Calculator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            background: black;
+        }
+
+        .calculator {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            background: #222222;
+            height: 100vh;
+            width: 100vw;
+            margin: 0 auto;
+        }
+
+        @media (min-width: 800px) {
+            .calculator {
+                width: 50vw;
+            }
+        }
+
+        .display {
+            background: dimgrey;
+            font-size: 3rem;
+            padding: 1.2rem;
+            text-align: right;
+            min-height: 3rem;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+        }
+        .history {
+            background: dimgrey;
+            font-size: 1rem;
+            text-align: left;
+        }
+
+        .buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            padding: 1rem;
+            flex-grow: 1;
+        }
+
+        .row {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .row button {
+            flex: 1;
+            padding: 1.2rem;
+            font-size: 1.5rem;
+            background: dimgrey;
+            border: none;
+            border-radius: 0.5rem;
+        }
+
+        button:hover {
+            background: darkslategrey;
+        }
+
+        button.operator {
+            background: orange;
+        }
+
+        button.operator:hover {
+            background: orangered;
+        }
+
+        button.clear {
+            background: lightskyblue;
+        }
+
+        button.clear:hover {
+            background: dodgerblue;
+        }
+        button.backspace {
+            background: lightskyblue;
+        }
+
+        button.backspace:hover {
+            background: dodgerblue;
+        }
+
+    </style>
+</head>
+<body>
+<div class="calculator">
+    <div id="history" class="history"></div>
+    <div id="display" class="display">0</div>
+    <div class="buttons">
+        <div class="row">
+            <button>0</button>
+            <button class="number">.</button>
+            <button class="operator">=</button>
+            <button class="operator">/</button>
+        </div>
+        <div class="row">
+            <button>1</button>
+            <button>2</button>
+            <button>3</button>
+            <button class="operator">x</button>
+        </div>
+        <div class="row">
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+            <button class="operator">+</button>
+        </div>
+        <div class="row">
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button class="operator">-</button>
+        </div>
+        <div class="row">
+            <button class="clear">CLEAR</button>
+            <button class="backspace">&#x232B;</button>
+        </div>
+    </div>
+</div>
+<script src="calculatorScript.js"></script>
+</body>
+
+</html>
